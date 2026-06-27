@@ -1,0 +1,6 @@
+{
+  "name": "Family Tree",
+  "description": "An interactive family tree builder with visual connection lines, genealogy tracing, and custom detail editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
